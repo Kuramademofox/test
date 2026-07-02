@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Syntelo | Enterprise-Grade IT &amp; Elite Human Capital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#bac3ff",
+                    "secondary-fixed-dim": "#cec3d3",
+                    "enterprise-blue": "#0A44FF",
+                    "surface-variant": "#333538",
+                    "on-primary-fixed-variant": "#0031c6",
+                    "surface-container": "#1e2023",
+                    "surface-container-highest": "#333538",
+                    "outline-variant": "#434657",
+                    "on-primary-fixed": "#001159",
+                    "graphite-matte": "#121417",
+                    "on-primary-container": "#d2d7ff",
+                    "tertiary-fixed": "#ffdad3",
+                    "on-tertiary-fixed": "#3d0500",
+                    "on-error": "#690005",
+                    "inverse-primary": "#0743fe",
+                    "error-container": "#93000a",
+                    "surface-container-low": "#1a1c1f",
+                    "surface-container-high": "#282a2d",
+                    "on-surface-variant": "#c4c5da",
+                    "tertiary-container": "#b82402",
+                    "primary": "#bac3ff",
+                    "on-primary": "#00208e",
+                    "on-secondary-fixed": "#1f1924",
+                    "on-background": "#e2e2e6",
+                    "background": "#111316",
+                    "tertiary-fixed-dim": "#ffb4a4",
+                    "error": "#ffb4ab",
+                    "secondary-fixed": "#eadfef",
+                    "warning-red": "#FF4F36",
+                    "titanium-silver": "#E6DFE4",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#8c1800",
+                    "primary-fixed": "#dee1ff",
+                    "primary-container": "#0a44ff",
+                    "tertiary": "#ffb4a4",
+                    "secondary-container": "#4b4451",
+                    "surface-bright": "#37393d",
+                    "surface-dim": "#111316",
+                    "on-tertiary-container": "#ffcfc5",
+                    "primary-fixed-dim": "#bac3ff",
+                    "inverse-surface": "#e2e2e6",
+                    "secondary": "#cec3d3",
+                    "on-surface": "#e2e2e6",
+                    "on-tertiary": "#630e00",
+                    "surface-container-lowest": "#0c0e11",
+                    "outline": "#8e8fa3",
+                    "on-secondary-container": "#bcb1c1",
+                    "surface": "#111316",
+                    "inverse-on-surface": "#2f3034",
+                    "on-secondary": "#352e3a",
+                    "on-secondary-fixed-variant": "#4b4451",
+                    "border-subtle": "#2A2D32"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1600px",
+                    "unit": "4px",
+                    "gutter": "48px",
+                    "margin": "64px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["JetBrains Mono"],
+                    "label-md": ["JetBrains Mono"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["11px", {"lineHeight": "1.2", "letterSpacing": "0.2em", "fontWeight": "500"}],
+                    "label-md": ["13px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg": ["80px", {"lineHeight": "1", "letterSpacing": "-0.04em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(18, 20, 23, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid #2A2D32;
+        }
+        .milled-border {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+        }
+        .section-spacer {
+            padding-top: 160px;
+            padding-bottom: 160px;
+        }
+        .text-kern-wide {
+            letter-spacing: 0.15em;
+        }
+        .offset-card:nth-child(even) {
+            transform: translateY(80px);
+        }
+    </style>
+</head>
+<body class="bg-graphite-matte text-on-surface font-body-md overflow-x-hidden selection:bg-enterprise-blue selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-graphite-matte/90 backdrop-blur-xl border-b border-border-subtle">
+<div class="flex justify-between items-center px-margin py-6 max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-md font-extrabold text-on-surface tracking-tighter" href="#">SYNTELO</a>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-label-md text-label-md text-enterprise-blue" href="#">SERVICES</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-white transition-colors" href="#">INFRASTRUCTURE</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-white transition-colors" href="#">TALENT</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-white transition-colors" href="#">CONTACT</a>
+</div>
+<button class="bg-white text-graphite-matte font-label-md text-label-md px-8 py-3 uppercase tracking-wider font-bold hover:bg-enterprise-blue hover:text-white transition-all">
+            Consultation
+        </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin pt-64 pb-32 min-h-screen flex flex-col items-start justify-center">
+<div class="max-w-4xl space-y-12">
+<div class="space-y-8">
+<span class="font-label-sm text-label-sm text-enterprise-blue border-l-2 border-enterprise-blue pl-4 uppercase">SYSTEM ARCHITECTURE // v4.0</span>
+<h1 class="font-display-lg text-display-lg leading-[0.95]">
+                    ENTERPRISE-GRADE IT. <br/>
+<span class="text-on-surface-variant">ELITE HUMAN CAPITAL.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    Syntelo architects secure digital infrastructure and provides elite engineering talent for forward-thinking organizations operating at global scale.
+                </p>
+</div>
+<div class="flex items-center gap-10">
+<button class="bg-enterprise-blue text-white font-label-md text-label-md px-12 py-6 uppercase tracking-widest font-bold hover:brightness-125 transition-all">
+                    Initiate Consultation
+                </button>
+<button class="border border-border-subtle text-on-surface font-label-md text-label-md px-12 py-6 uppercase tracking-widest hover:bg-white/5 transition-all">
+                    Explore Ecosystem
+                </button>
+</div>
+</div>
+<div class="w-full mt-32 h-[600px] relative glass-panel overflow-hidden border border-border-subtle">
+
+<div class="absolute bottom-10 left-10 font-label-sm text-label-sm text-on-surface-variant tracking-[0.3em]">
+                SCALABLE INFRASTRUCTURE CORE // NULL_01
+            </div>
+</div>
+</section>
+<!-- Proof Section -->
+<section class="border-y border-border-subtle bg-surface-container-lowest/30">
+<div class="max-w-container-max mx-auto px-margin">
+<div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-border-subtle py-24">
+<div class="py-12 md:px-16 flex flex-col justify-center space-y-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em]">OPERATIONAL UPTIME</span>
+<div class="font-display-lg text-headline-lg font-bold text-on-surface">99.99%</div>
+</div>
+<div class="py-12 md:px-16 flex flex-col justify-center space-y-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em]">SECURITY COMPLIANCE</span>
+<div class="font-display-lg text-headline-lg font-bold text-on-surface uppercase">ISO/HIPAA</div>
+</div>
+<div class="py-12 md:px-16 flex flex-col justify-center space-y-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em]">ENGINEERING POOL</span>
+<div class="font-display-lg text-headline-lg font-bold text-on-surface">500+ SENIOR</div>
+</div>
+</div>
+<div class="border-t border-border-subtle py-16 flex flex-wrap justify-between items-center gap-16 grayscale opacity-30 px-margin">
+<img class="h-6 w-auto" data-alt="Client Logo 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7zPxh1VJxUhXfqq5796HbJnWjCfAJqizCaUK1D9wwpGIXp04CZ0krUHl5wQB-gbUympe5Do1e-CiJJPB8Sr7E2vCZNMbZ20l79_KBN_OkBI7owA4VuLkcTFN_7iqNRD4Xqm0LlkksoZfZCr7G0XCDjEjUgLeHr2Ss6uTfdv59nuh_WhyX6nMYyaBAESZGaFxB1LKDCIrAhmRA2R-CRJ8wSJHqlwzGdqNcAZRDQThSxvA7Q35garoDY4214M_aSe3C14CLNMlDgc6y"/>
+<img class="h-6 w-auto" data-alt="Client Logo 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsqeTdY2W2rLEk0edO6QURoUO5HduJW0hWB_UezyGbbwyL9_A1qM6qeX5x3VK970i8KRUtwP4eYwcFYDPNyPtslQcaOupcq7sldsx-LR1eBLqWegHsMXWDwcsP8hxvPS17Vc4Zu5IXm2PU6NYY7Vhj31MlL1VcL_YTdrBu_BUn7yROY3OZqbLUimMpij3550grAjZQp2pGspajgoGLXzMbZCnNUj5nqO_OJmHKSXpwOFuYTOW4fur_O6nIa-uJH7dEmGLixQmIZRcL"/>
+<img class="h-6 w-auto" data-alt="Client Logo 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx_ncMuuXtA4XnHGtlRA-MbeENP1PBbXV1MqQHJLT89E5q2dmrSLi4Hp04TowaYf4ZfexggG9gfRizUQGc3XLoORqIJTX-iVrR_eTYvAfsF6YQqfVko5riJDQu_bLpSbvWXYhpYHPgjf8xB67WtSTucQypG_m9iybdSKIk7VezA9jyF5PVddBgQYc9GxdeaXlep_YRygfNWNRyEX4kvy3YYN6Kq7J2Da_oRDm4f8ppqQs6oLj9MiyXihAMNDKslRAbk55DL3MlB3k2"/>
+<img class="h-6 w-auto" data-alt="Client Logo 4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgGAJKtXbKKUoBCYqqmPrfzfsc56jw_vpqBTQVPwmLG8xJxg5Lpohk_vYCjIW8aznwpdYQ_Zsy08k8dtK5z7j07TRyvuER7Unu8bET4FulQ60zMgkLjUXzf-BAk_tlO-QLGHLIb1d07eiE3oU8eoXrUUg9u1fQTxzT5leVTPHti0PlOnlCwZQBn5qbVTatmFjRK3ZQ8A9zbvNbwb9iGLFbZL0jAHTENB5vVG3KXLriSSF7VH7QZWqlSzdtX3ZdeHfI2pFVfvQDBLiz"/>
+<img class="h-6 w-auto" data-alt="Client Logo 5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp_3ZL34rJnIhVdRgV9HV9-yyHzSSKTb78I9QQoHs9vtzfNo8koxJN7s2SPm5C0fAAVDs6PT1RmtoN8bpPQulV0FtTJdpZxJfX6F4km6N-Gh7jXDhPZV7TwK8YllEf509kFXFwCMjPkhO8G4hjTIhzzom_C80qWKKGEZGTsYWgKNiahzLoonTBMModSTPA-nsOtQReSyJHhWzDzLuodS0jBz3cL2oVNju5Y_HLXTKMxK-CCLs0B_3z4OHCzVR6hGV3Es9RUaU80Nfi"/>
+</div>
+</div>
+</section>
+<!-- Expansive Services Section -->
+<section class="max-w-container-max mx-auto px-margin section-spacer">
+<div class="mb-32 max-w-3xl space-y-8">
+<span class="font-label-sm text-label-sm text-enterprise-blue tracking-[0.3em]">01 // CORE COMPETENCIES</span>
+<h2 class="font-display-lg text-headline-lg lg:text-[64px] leading-tight">ARCHITECTURAL CAPABILITIES FOR THE NEW ECONOMY</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-48">
+<!-- Service 1: Large & Heroic -->
+<div class="space-y-12 md:col-span-2 border-t border-border-subtle pt-12 flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="md:w-1/3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono">ID_001</span>
+<h3 class="font-headline-lg text-headline-lg mt-4">Cloud Infrastructure Mastery</h3>
+</div>
+<div class="md:w-1/2 space-y-8">
+<p class="font-body-lg text-body-lg text-on-surface-variant">Multi-cloud deployment strategies designed for zero-latency operations and hyper-scale growth across AWS, Azure, and private data centers. Our architecture is built to withstand the rigors of global traffic.</p>
+<a class="inline-flex items-center text-enterprise-blue font-label-md text-label-md tracking-widest hover:gap-6 transition-all" href="#">
+                        EXPLORE THE FRAMEWORK <span class="material-symbols-outlined ml-4">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 2: Offset Layout -->
+<div class="offset-card border-t border-border-subtle pt-12 space-y-8">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono">ID_002</span>
+<h3 class="font-headline-md text-headline-md">Elite Staff Augmentation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Vetted senior engineering talent deployed within 24 hours to secure and scale your mission-critical projects.</p>
+</div>
+<!-- Service 3: Offset Layout -->
+<div class="offset-card border-t border-border-subtle pt-12 space-y-8">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono">ID_003</span>
+<h3 class="font-headline-md text-headline-md">Advanced DevSecOps</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Integrated security pipelines that treat policy as code, ensuring continuous delivery without compromising integrity.</p>
+</div>
+<!-- Service 4: Offset Layout -->
+<div class="offset-card border-t border-border-subtle pt-12 space-y-8">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono">ID_004</span>
+<h3 class="font-headline-md text-headline-md">Data Sovereignty</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Local compliance and residency management for global operations, ensuring data privacy across all jurisdictions.</p>
+</div>
+<!-- Service 5: Offset Layout -->
+<div class="offset-card border-t border-border-subtle pt-12 space-y-8">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono">ID_005</span>
+<h3 class="font-headline-md text-headline-md">Legacy Refactoring</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Surgical modernization of monolithic systems into high-performance microservices architecture.</p>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="max-w-container-max mx-auto px-margin section-spacer border-t border-border-subtle">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<div class="lg:col-span-5 space-y-12">
+<span class="font-label-sm text-label-sm text-enterprise-blue uppercase tracking-[0.4em]">02 // TRUST MODEL</span>
+<h2 class="font-display-lg text-headline-lg lg:text-[56px] leading-[1.1]">SECURITY-FIRST ARCHITECTURAL DESIGN</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed max-w-xl">
+                    We operate on a zero-trust architectural foundation. Every consultant we deploy and every line of infrastructure we script is audited against rigorous international standards. Security is not an add-on; it is the substrate.
+                </p>
+</div>
+<div class="lg:col-span-7 flex flex-col justify-center gap-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="space-y-6">
+<div class="w-16 h-16 bg-enterprise-blue flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">verified_user</span>
+</div>
+<h4 class="font-headline-md text-headline-md">The Titanium Methodology</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Our proprietary delivery framework ensures that every project stage is measurable, documented, and fully auditable by your internal compliance teams.
+                        </p>
+</div>
+<div class="space-y-6">
+<div class="w-16 h-16 bg-white/5 border border-border-subtle flex items-center justify-center">
+<span class="material-symbols-outlined text-enterprise-blue text-3xl">domain</span>
+</div>
+<h4 class="font-headline-md text-headline-md">High-Stakes Verticals</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Specialized expertise in FinTech, Aerospace, and Defense infrastructure where 100% reliability is the absolute minimum requirement.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Massive Call to Action -->
+<section class="max-w-container-max mx-auto px-margin pb-64">
+<div class="bg-surface-container-low border border-border-subtle p-24 lg:p-48 text-center space-y-16 relative overflow-hidden">
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#0A44FF 1px, transparent 1px); background-size: 40px 40px;"></div>
+<div class="relative z-10 space-y-8">
+<span class="font-label-sm text-label-sm text-enterprise-blue tracking-[0.5em] uppercase">SYSTEM READY FOR DEPLOYMENT</span>
+<h3 class="font-display-lg text-headline-lg lg:text-[72px] max-w-4xl mx-auto leading-[1]">
+                    HARDEN YOUR DIGITAL INFRASTRUCTURE.
+                </h3>
+</div>
+<button class="bg-enterprise-blue text-white font-label-md text-label-md px-16 py-8 uppercase tracking-[0.3em] font-bold hover:scale-105 transition-transform relative z-10">
+                INITIATE PROTOCOL
+            </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-graphite-matte border-t border-border-subtle">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin py-32 max-w-container-max mx-auto">
+<div class="space-y-10">
+<div class="font-display-lg text-headline-md font-extrabold text-on-surface tracking-tighter">SYNTELO</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed max-w-xs tracking-wider">
+                Architecting the future of enterprise systems with industrial precision and elite human talent. Established 2024.
+            </p>
+</div>
+<div class="flex flex-col gap-6">
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-widest">Solutions</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Services</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Infrastructure</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Talent</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Security</a>
+</div>
+<div class="flex flex-col gap-6">
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-widest">Company</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">About Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Careers</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Security Compliance</a>
+</div>
+<div class="flex flex-col gap-6">
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-widest">Legal</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Cookie Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-enterprise-blue transition-colors" href="#">Legal Notice</a>
+</div>
+</div>
+<div class="border-t border-border-subtle py-12 px-margin">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+                © 2024 Syntelo Enterprise Systems. CIN: U74140DL2024PTC123456 | GSTIN: 07AAAAA0000A1Z5
+            </p>
+<div class="flex gap-12">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-[0.2em]">LONDON // SINGAPORE // NEW YORK</span>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>
